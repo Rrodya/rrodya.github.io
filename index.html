@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Я молодец! 🎉</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="background-animation"></div>
+    <div class="floating-shapes">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+        <div class="shape shape-5"></div>
+    </div>
+
+    <div class="container">
+        <header class="header">
+            <h1 class="title">
+                <span class="title-icon">🌟</span>
+                Я молодец!
+                <span class="title-icon">🌟</span>
+            </h1>
+            <p class="subtitle">Записывай свои успехи, даже самые маленькие. Каждый день - это победа!</p>
+        </header>
+
+        <div class="add-success-section">
+            <div class="form-container">
+                <h2 class="form-title">✨ Добавить новый успех</h2>
+                <form id="successForm" class="success-form">
+                    <div class="form-group">
+                        <label for="successTitle" class="form-label">Название успеха</label>
+                        <input 
+                            type="text" 
+                            id="successTitle" 
+                            class="form-input" 
+                            placeholder="Например: Выпил 2 литра воды"
+                            required
+                        >
+                    </div>
+                    <div class="form-group">
+                        <label for="successDescription" class="form-label">Описание</label>
+                        <textarea 
+                            id="successDescription" 
+                            class="form-textarea" 
+                            placeholder="Расскажи подробнее о своем успехе..."
+                            rows="4"
+                        ></textarea>
+                    </div>
+                    <div class="form-group">
+                        <label for="successEmoji" class="form-label">Выбери эмодзи</label>
+                        <div class="emoji-selector">
+                            <button type="button" class="emoji-btn" data-emoji="🎉">🎉</button>
+                            <button type="button" class="emoji-btn" data-emoji="💪">💪</button>
+                            <button type="button" class="emoji-btn" data-emoji="⭐">⭐</button>
+                            <button type="button" class="emoji-btn" data-emoji="🔥">🔥</button>
+                            <button type="button" class="emoji-btn" data-emoji="🚀">🚀</button>
+                            <button type="button" class="emoji-btn" data-emoji="🎯">🎯</button>
+                            <button type="button" class="emoji-btn" data-emoji="💎">💎</button>
+                            <button type="button" class="emoji-btn" data-emoji="🌈">🌈</button>
+                            <button type="button" class="emoji-btn" data-emoji="✨">✨</button>
+                            <button type="button" class="emoji-btn" data-emoji="🎨">🎨</button>
+                            <button type="button" class="emoji-btn" data-emoji="🏆">🏆</button>
+                            <button type="button" class="emoji-btn" data-emoji="❤️">❤️</button>
+                        </div>
+                        <input type="hidden" id="selectedEmoji" value="🎉">
+                    </div>
+                    <button type="submit" class="submit-btn">
+                        <span>Добавить успех</span>
+                        <span class="btn-icon">✨</span>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="successes-section">
+            <h2 class="section-title">
+                <span class="section-icon">📝</span>
+                Мои успехи
+                <span class="count-badge" id="successCount">0</span>
+            </h2>
+            <div id="successesList" class="successes-list">
+                <div class="empty-state" id="emptyState">
+                    <div class="empty-icon">🎯</div>
+                    <p class="empty-text">Пока нет записей. Добавь свой первый успех!</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="confetti-container" id="confettiContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
